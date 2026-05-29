@@ -1,0 +1,398 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+      
+}
+
+
+
+
+
+
+body{
+    display: flex;
+}
+
+
+
+
+
+
+
+#header{
+    display: flex;
+    flex-direction: column;
+    position: sticky;
+    top: 0;
+    background-color: #f3f3f2;
+    width: 22%;
+    height: 100vh;
+   align-items: center;
+
+;
+}
+#imagem{
+   width: 160px;
+   height: 160px;
+   border-radius: 50%;
+   object-fit: cover;
+   margin-top: 5vh;
+}
+
+
+
+
+
+
+.smith{
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    margin-top: 9px;
+    font-size: 24px;
+}
+.list1{
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    margin-top: 3.5vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.lis{
+    display: flex;
+      margin: 9px;
+      font-size: 17px;
+    
+       opacity: 0.8;
+        list-style: none;
+          justify-content: center;
+        
+}
+.yes{
+    align-items: center;
+    text-decoration: none;
+    color: black;
+
+}
+
+.yes:hover{
+    text-decoration: underline 2px  ;
+}
+#un:hover{
+    text-decoration: none;
+}
+h2{
+    font-family: 'Poppins', sans-serif;
+      font-size: 18px;
+    margin-top: 30vh;
+   
+}
+#header input[type="text"]{
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    opacity: 0.5;
+    display: flex;
+ box-sizing: border-box;
+  border: 0.5px solid #dedede;
+  height: 5.5vh;
+  width: 23vh;
+  margin-top: 12px;
+  align-self: center;
+}
+#header input[type="text"]:focus{
+     border-color: #ffffff;
+    outline: none;
+}
+#tipo_cabeçalho{
+    width: 100%;
+    height: 23.2vh;
+    background-color: rgb(199, 180, 138);
+   display: flex;
+   flex-direction: column;
+}
+.jorge{
+     font-family: 'Poppins', sans-serif;
+    display: flex;
+    margin-left: 38vh;
+    margin-top: 62px;
+}
+.jorgee{
+    text-transform: uppercase;
+    display: flex;
+     font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+     opacity: 0.5;
+     text-decoration: underline;
+     letter-spacing: 2px;
+    padding-left: 10px;
+    list-style: none;
+}
+.yeah{
+    text-decoration: none;
+    color: black;
+
+}
+#segtitulo{
+    font-weight: 700;
+    font-family: 'Poppins', sans-serif;
+    font-size: 40px;
+    margin-left: 39vh;
+    padding-top: 10px;
+}
+#dir{
+    width: 78%;
+    display: flex;
+    flex-direction: column;
+}
+#footer{
+    display: flex;
+    background-color: #252525;
+    width: 100%;
+    height: 60vh;
+    align-items: flex-start;
+    padding-top: 8vh;
+
+}
+.topicos{
+  display: flex;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    list-style: none;
+    flex-direction: column;
+   
+    margin-left: 2.5vh;
+   
+}
+#esquerdinha{
+    margin-left: 25vh;
+}
+.topico{
+   display: flex;
+  font-size: 14px;
+  flex-wrap: wrap;
+   
+}
+ul img{
+    display: flex;
+    width: 11vh;
+    height: 11vh;
+    object-fit: cover;
+}
+.topic{
+   display: flex;
+   
+}
+#bobao{
+     display: flex;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    max-width: 33vh;
+    flex-wrap: wrap;
+   
+   
+}
+.topi{
+    
+     display: flex;
+  flex-wrap: wrap;
+   justify-content: center;
+   margin: 0;
+   list-style: none;
+}
+.titulo{
+     font-family: 'Poppins', sans-serif;
+    font-size: 18px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 4vh;
+}
+.datas{
+    margin: 7px;
+    opacity: 0.4;
+    font-size: 15px;
+    
+}
+.linha{
+    opacity: 0.2;
+    width: 37vh;
+    margin-bottom: 7px;
+}
+.s1{
+   width: 176px;
+}
+.s2{
+   width: 194px;
+}
+.s3{
+   width: 171px;
+}
+.s4{
+   width: 199px;
+}
+.s5{
+   width: 220px;
+}
+#s2{
+  opacity: 1;
+  font-size: 40px;
+}
+#iimg{
+    display: flex;
+    width: 2vh;
+    height: 2vh;
+    object-fit: cover;
+    margin-right: 30px;
+    opacity: none;
+    
+}
+.quest{
+    font-size: 15px;
+    opacity: 1;
+    padding-bottom: 17px;
+    
+}
+.espaço{
+    margin-bottom: 1.5vh;
+}
+.questo{
+     font-size: 15px;
+    padding-bottom: 17px;
+}
+#isp{
+    opacity: 0.5;
+}
+.w{
+    opacity: 1;
+}
+#icons{
+   display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    
+    margin-top: 11vh;
+    margin-left: 13vh;
+    max-width: 120vh;
+    height: 66vh;
+  
+}
+.t{
+    font-family: 'Poppins', sans-serif;
+    font-size: 27px;
+    margin-left: 21vh;
+    margin-top: 8vh;
+    font-weight: 700;
+    padding-bottom: 20px;
+}
+.d{
+    display: flex;
+    flex-wrap: wrap;
+    margin: 15px;
+    width: 28vh;
+    height: 15vh;
+    
+    background-color: #f9f9f9;
+}
+.ddd{
+    
+    display: flex;
+    justify-content:center;
+     margin-left: 21vh;
+
+}
+.dd{
+      font-family: 'Poppins', sans-serif;
+    display:flex;
+    
+}
+.dddd{
+       font-family: 'Poppins', sans-serif;
+     display: flex;
+    justify-content:center;
+   
+}
+.paragrafo{
+    margin-top:3vh;
+    padding-bottom: 3px;
+    opacity: 0.3;
+}
+.paragrafo2{
+    margin-top:3vh;
+    padding-bottom: 3px;
+   
+}
+#ç{
+    opacity: 0.3;
+}
+#formulario{
+    margin-top: 6vh;
+    margin-left: 21vh;
+    height: 60vh;
+    width: 57vh;
+    background-color: #f9f9f9;
+    margin-bottom: 18vh;
+    
+   
+   
+}
+
+#nada{
+     margin-top: 6vh;
+    margin-left: 4vh;
+    display: flex;
+     height: 60vh;
+    width: 57vh;
+    background-color:#e9e9e9;
+}
+#organização2{
+    display: flex;
+}
+.ttt{
+       font-family: 'Poppins', sans-serif;
+       font-size: 16px;
+       opacity: 0.5;
+       display: flex;
+       box-sizing: border-box;
+       border: 0.8px solid #9d9d9d;
+       height: 5.5vh;
+       width: 48vh;
+       margin-top: 20px;
+       margin-left: 5vh;
+      
+}
+textarea{
+    height: 5vh;
+     width: 48vh;
+     font-family: 'Poppins', sans-serif;
+       font-size: 16px;
+       opacity: 0.5;
+       display: flex;
+       box-sizing: border-box;
+       border: 0.8px solid #9d9d9d;
+       height: 6vh;
+       margin-top: 20px;
+       margin-left: 5vh;
+       padding-bottom: 20vh;
+      
+}
+.kdkd{
+    margin-top: 40px;
+}
+button{
+    margin-top: 20px;
+      margin-left: 5vh;
+      border-radius: 4vh;
+    width: 21vh;
+    height: 6vh;
+    background-color: #c4a06e;
+    color: rgb(255, 255, 255);
+    border: solid 1px #c49b63;
+    padding: 10px 20px;
+    font-size: 17px;
+    cursor: pointer;
+}
+button:hover{
+     background-color: rgb(255, 255, 255);
+    color: #c49b63;
+    opacity: 0.8;
+}
